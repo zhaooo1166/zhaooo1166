@@ -50,16 +50,6 @@
 
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=zhaooo1166&theme=flat&no-frame=true&column=7" alt="Trophies" />
-</div>
-
-## 📈 Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zhaooo1166&theme=minimal&hide_border=true" alt="Activity graph" width="100%" />
-
 <div align="center">
 
 ![Profile views](https://komarev.com/ghpvc/?username=zhaooo1166&color=blue&style=flat-square)
